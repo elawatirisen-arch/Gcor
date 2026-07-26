@@ -1,0 +1,2170 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <meta
+        name="description"
+        content="alipstr Admin Panel - Kelola produk UID Free Fire, Akun Free Fire, dan Script Generator."
+    >
+
+    <meta
+        name="author"
+        content="alipstr"
+    >
+
+    <meta
+        name="theme-color"
+        content="#0b1020"
+    >
+
+    <title>alipstr Admin Panel</title>
+
+
+    <!-- =====================================================
+         GOOGLE FONT
+         ===================================================== -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link
+        rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin
+    >
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet"
+    >
+
+
+    <!-- =====================================================
+         ADMIN CSS
+         ===================================================== -->
+
+    <link
+        rel="stylesheet"
+        href="style.css"
+    >
+
+</head>
+
+
+<body>
+
+
+<!-- =========================================================
+     LOADING SCREEN
+     ========================================================= -->
+
+<div
+    id="loading-screen"
+    class="loading-screen"
+>
+
+    <div class="loading-content">
+
+        <div class="loading-logo">
+            <span>ALIP</span>
+            <strong>STR</strong>
+        </div>
+
+        <h1>
+            ALIPSTR ADMIN PANEL
+        </h1>
+
+        <p>
+            Menyiapkan dashboard admin...
+        </p>
+
+        <div class="loading-progress">
+            <span></span>
+        </div>
+
+    </div>
+
+</div>
+
+
+<!-- =========================================================
+     ADMIN APPLICATION
+     ========================================================= -->
+
+<div
+    id="admin-app"
+    class="admin-app"
+    hidden
+>
+
+
+    <!-- =====================================================
+         LOGIN PAGE
+         ===================================================== -->
+
+    <section
+        id="login-page"
+        class="login-page"
+    >
+
+        <div class="login-background">
+
+            <div class="login-decoration login-decoration-one"></div>
+
+            <div class="login-decoration login-decoration-two"></div>
+
+            <div class="login-decoration login-decoration-three"></div>
+
+        </div>
+
+
+        <div class="login-container">
+
+
+            <!-- BRAND -->
+
+            <div class="login-brand">
+
+                <div class="brand-logo">
+                    A
+                </div>
+
+                <div class="brand-name">
+
+                    <strong>
+                        alipstr
+                    </strong>
+
+                    <span>
+                        ADMIN PANEL
+                    </span>
+
+                </div>
+
+            </div>
+
+
+            <!-- LOGIN CARD -->
+
+            <div class="ALIPSTOREBYAL58520">
+
+                <div class="ALIP_666/572937">
+
+                    <div class="security-icon">
+                        🔐
+                    </div>
+
+                    <span class="section-eyebrow">
+                        PRIVATE ACCESS
+                    </span>
+
+                    <h1>
+                        Selamat Datang
+                    </h1>
+
+                    <p>
+                        Silakan login untuk mengakses panel
+                        pengelolaan produk alipstr.
+                    </p>
+
+                </div>
+
+
+                <!-- LOGIN FORM -->
+
+                <form
+                    id="admin-login-form"
+                    class="admin-login-form"
+                    autocomplete="off"
+                >
+
+                    <div class="form-group">
+
+                        <label for="admin-username">
+                            Username
+                        </label>
+
+                        <div class="input-wrapper">
+
+                            <span class="input-icon">
+                                👤
+                            </span>
+
+                            <input
+                                type="text"
+                                id="admin-username"
+                                name="username"
+                                placeholder="Masukkan username admin"
+                                autocomplete="username"
+                                required
+                            >
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="admin-password">
+                            Password
+                        </label>
+
+                        <div class="input-wrapper">
+
+                            <span class="input-icon">
+                                🔒
+                            </span>
+
+                            <input
+                                type="password"
+                                id="admin-password"
+                                name="password"
+                                placeholder="Masukkan password admin"
+                                autocomplete="current-password"
+                                required
+                            >
+
+                            <button
+                                type="button"
+                                id="toggle-password"
+                                class="password-toggle"
+                            >
+                                👁
+                            </button>
+
+                        </div>
+
+                    </div>
+
+
+                    <div
+                        id="login-error"
+                        class="form-error"
+                        hidden
+                    >
+                        Username atau password tidak valid.
+                    </div>
+
+
+                    <button
+                        type="submit"
+                        id="login-submit"
+                        class="primary-button login-button"
+                    >
+
+                        <span class="button-text">
+                            Login Admin
+                        </span>
+
+                        <span
+                            class="button-loader"
+                            hidden
+                        >
+                            Memverifikasi...
+                        </span>
+
+                    </button>
+
+
+                    <div class="security-notice">
+
+                        <span>
+                            🛡️
+                        </span>
+
+                        <p>
+                            Area ini khusus untuk administrator
+                            yang berwenang.
+                        </p>
+
+                    </div>
+
+                </form>
+
+            </div>
+
+
+            <p class="login-footer">
+                © 2026 alipstr. All rights reserved.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- =====================================================
+         DASHBOARD PAGE
+         ===================================================== -->
+
+    <div
+        id="dashboard-page"
+        class="dashboard-page"
+        hidden
+    >
+
+
+        <!-- =================================================
+             SIDEBAR
+             ================================================= -->
+
+        <aside
+            id="admin-sidebar"
+            class="admin-sidebar"
+        >
+
+            <!-- SIDEBAR BRAND -->
+
+            <div class="sidebar-brand">
+
+                <a
+                    href="#dashboard"
+                    class="sidebar-brand-link"
+                    data-admin-route="dashboard"
+                >
+
+                    <span class="sidebar-logo">
+                        A
+                    </span>
+
+                    <span class="sidebar-brand-text">
+
+                        <strong>
+                            alipstr
+                        </strong>
+
+                        <small>
+                            ADMIN PANEL
+                        </small>
+
+                    </span>
+
+                </a>
+
+
+                <button
+                    type="button"
+                    id="sidebar-close"
+                    class="sidebar-close"
+                >
+                    ×
+                </button>
+
+            </div>
+
+
+            <!-- SIDEBAR NAVIGATION -->
+
+            <nav
+                class="sidebar-navigation"
+                aria-label="Navigasi admin"
+            >
+
+                <span class="sidebar-label">
+                    MENU UTAMA
+                </span>
+
+
+                <a
+                    href="#dashboard"
+                    class="sidebar-link active"
+                    data-admin-route="dashboard"
+                >
+
+                    <span class="sidebar-link-icon">
+                        ◼
+                    </span>
+
+                    <span>
+                        Dashboard
+                    </span>
+
+                </a>
+
+
+                <span class="sidebar-label">
+                    PRODUK
+                </span>
+
+
+                <a
+                    href="#uid"
+                    class="sidebar-link"
+                    data-admin-route="uid"
+                >
+
+                    <span class="sidebar-link-icon">
+                        🆔
+                    </span>
+
+                    <span>
+                        UID Free Fire
+                    </span>
+
+                    <span
+                        id="sidebar-uid-count"
+                        class="sidebar-count"
+                    >
+                        0
+                    </span>
+
+                </a>
+
+
+                <a
+                    href="#accounts"
+                    class="sidebar-link"
+                    data-admin-route="accounts"
+                >
+
+                    <span class="sidebar-link-icon">
+                        🎮
+                    </span>
+
+                    <span>
+                        Akun Free Fire
+                    </span>
+
+                    <span
+                        id="sidebar-account-count"
+                        class="sidebar-count"
+                    >
+                        0
+                    </span>
+
+                </a>
+
+
+                <a
+                    href="#scripts"
+                    class="sidebar-link"
+                    data-admin-route="scripts"
+                >
+
+                    <span class="sidebar-link-icon">
+                        💻
+                    </span>
+
+                    <span>
+                        Script Generator
+                    </span>
+
+                    <span
+                        id="sidebar-script-count"
+                        class="sidebar-count"
+                    >
+                        0
+                    </span>
+
+                </a>
+
+
+                <span class="sidebar-label">
+                    SISTEM
+                </span>
+
+
+                <a
+                    href="#settings"
+                    class="sidebar-link"
+                    data-admin-route="settings"
+                >
+
+                    <span class="sidebar-link-icon">
+                        ⚙️
+                    </span>
+
+                    <span>
+                        Pengaturan
+                    </span>
+
+                </a>
+
+            </nav>
+
+
+            <!-- SIDEBAR FOOTER -->
+
+            <div class="sidebar-footer">
+
+                <div class="admin-profile">
+
+                    <div class="admin-avatar">
+                        A
+                    </div>
+
+                    <div class="admin-profile-info">
+
+                        <strong>
+                            Administrator
+                        </strong>
+
+                        <span>
+                            Online
+                        </span>
+
+                    </div>
+
+                    <span class="online-indicator"></span>
+
+                </div>
+
+
+                <button
+                    type="button"
+                    id="logout-button"
+                    class="logout-button"
+                >
+
+                    <span>
+                        ⇥
+                    </span>
+
+                    Keluar
+
+                </button>
+
+            </div>
+
+        </aside>
+
+
+        <!-- SIDEBAR OVERLAY -->
+
+        <div
+            id="sidebar-overlay"
+            class="sidebar-overlay"
+            hidden
+        ></div>
+
+
+        <!-- =================================================
+             MAIN ADMIN
+             ================================================= -->
+
+        <main class="admin-main">
+
+
+            <!-- TOPBAR -->
+
+            <header class="admin-topbar">
+
+                <div class="topbar-left">
+
+                    <button
+                        type="button"
+                        id="sidebar-toggle"
+                        class="sidebar-toggle"
+                    >
+                        ☰
+                    </button>
+
+                    <div class="breadcrumb">
+
+                        <span>
+                            alipstr
+                        </span>
+
+                        <span>
+                            /
+                        </span>
+
+                        <strong id="breadcrumb-current">
+                            Dashboard
+                        </strong>
+
+                    </div>
+
+                </div>
+
+
+                <div class="topbar-actions">
+
+
+                    <a
+                        href="../index.html"
+                        class="view-store-button"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+
+                        <span>
+                            ↗
+                        </span>
+
+                        Lihat Store
+
+                    </a>
+
+
+                    <button
+                        type="button"
+                        id="notification-button"
+                        class="notification-button"
+                    >
+
+                        <span>
+                            🔔
+                        </span>
+
+                        <span
+                            id="notification-badge"
+                            class="notification-badge"
+                            hidden
+                        >
+                            0
+                        </span>
+
+                    </button>
+
+
+                    <div class="topbar-profile">
+
+                        <div class="topbar-avatar">
+                            A
+                        </div>
+
+                        <div class="topbar-profile-info">
+
+                            <strong>
+                                Admin
+                            </strong>
+
+                            <span>
+                                Administrator
+                            </span>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </header>
+
+
+            <!-- ADMIN CONTENT -->
+
+            <div class="admin-content">
+
+
+                <!-- =================================================
+                     DASHBOARD SECTION
+                     ================================================= -->
+
+                <section
+                    id="dashboard-section"
+                    class="admin-section active"
+                    data-admin-page="dashboard"
+                >
+
+                    <div class="page-title-area">
+
+                        <div>
+
+                            <span class="section-eyebrow">
+                                OVERVIEW
+                            </span>
+
+                            <h1>
+                                Dashboard
+                            </h1>
+
+                            <p>
+                                Selamat datang kembali di Admin Panel
+                                alipstr.
+                            </p>
+
+                        </div>
+
+                        <div class="page-date">
+
+                            <span>
+                                Hari ini
+                            </span>
+
+                            <strong id="current-date">
+                                -
+                            </strong>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- STATISTICS -->
+
+                    <div class="stats-grid">
+
+
+                        <article class="stat-card stat-card-uid">
+
+                            <div class="stat-card-top">
+
+                                <div>
+
+                                    <span class="stat-label">
+                                        TOTAL UID
+                                    </span>
+
+                                    <strong
+                                        id="stat-total-uid"
+                                        class="stat-value"
+                                    >
+                                        0
+                                    </strong>
+
+                                </div>
+
+                                <div class="stat-icon">
+                                    🆔
+                                </div>
+
+                            </div>
+
+                            <div class="stat-footer">
+
+                                <span>
+                                    Produk UID tersedia
+                                </span>
+
+                                <a
+                                    href="#uid"
+                                    data-admin-route="uid"
+                                >
+                                    Kelola →
+                                </a>
+
+                            </div>
+
+                        </article>
+
+
+                        <article class="stat-card stat-card-account">
+
+                            <div class="stat-card-top">
+
+                                <div>
+
+                                    <span class="stat-label">
+                                        TOTAL AKUN
+                                    </span>
+
+                                    <strong
+                                        id="stat-total-accounts"
+                                        class="stat-value"
+                                    >
+                                        0
+                                    </strong>
+
+                                </div>
+
+                                <div class="stat-icon">
+                                    🎮
+                                </div>
+
+                            </div>
+
+                            <div class="stat-footer">
+
+                                <span>
+                                    Produk akun tersedia
+                                </span>
+
+                                <a
+                                    href="#accounts"
+                                    data-admin-route="accounts"
+                                >
+                                    Kelola →
+                                </a>
+
+                            </div>
+
+                        </article>
+
+
+                        <article class="stat-card stat-card-script">
+
+                            <div class="stat-card-top">
+
+                                <div>
+
+                                    <span class="stat-label">
+                                        TOTAL SCRIPT
+                                    </span>
+
+                                    <strong
+                                        id="stat-total-scripts"
+                                        class="stat-value"
+                                    >
+                                        0
+                                    </strong>
+
+                                </div>
+
+                                <div class="stat-icon">
+                                    💻
+                                </div>
+
+                            </div>
+
+                            <div class="stat-footer">
+
+                                <span>
+                                    Script tersedia
+                                </span>
+
+                                <a
+                                    href="#scripts"
+                                    data-admin-route="scripts"
+                                >
+                                    Kelola →
+                                </a>
+
+                            </div>
+
+                        </article>
+
+
+                        <article class="stat-card stat-card-total">
+
+                            <div class="stat-card-top">
+
+                                <div>
+
+                                    <span class="stat-label">
+                                        TOTAL PRODUK
+                                    </span>
+
+                                    <strong
+                                        id="stat-total-products"
+                                        class="stat-value"
+                                    >
+                                        0
+                                    </strong>
+
+                                </div>
+
+                                <div class="stat-icon">
+                                    📦
+                                </div>
+
+                            </div>
+
+                            <div class="stat-footer">
+
+                                <span>
+                                    Semua produk
+                                </span>
+
+                                <a
+                                    href="#uid"
+                                    data-admin-route="uid"
+                                >
+                                    Lihat →
+                                </a>
+
+                            </div>
+
+                        </article>
+
+                    </div>
+
+
+                    <!-- QUICK ACTIONS -->
+
+                    <section class="quick-actions-section">
+
+                        <div class="section-heading">
+
+                            <span class="section-eyebrow">
+                                QUICK ACTION
+                            </span>
+
+                            <h2>
+                                Tambah Produk
+                            </h2>
+
+                            <p>
+                                Pilih kategori untuk menambahkan produk
+                                baru ke database.
+                            </p>
+
+                        </div>
+
+
+                        <div class="quick-actions-grid">
+
+
+                            <button
+                                type="button"
+                                class="quick-action-card"
+                                data-add-category="uid"
+                            >
+
+                                <span class="quick-action-icon">
+                                    🆔
+                                </span>
+
+                                <span>
+
+                                    <strong>
+                                        Tambah UID
+                                    </strong>
+
+                                    <small>
+                                        Posting UID Free Fire
+                                    </small>
+
+                                </span>
+
+                                <span>
+                                    →
+                                </span>
+
+                            </button>
+
+
+                            <button
+                                type="button"
+                                class="quick-action-card"
+                                data-add-category="accounts"
+                            >
+
+                                <span class="quick-action-icon">
+                                    🎮
+                                </span>
+
+                                <span>
+
+                                    <strong>
+                                        Tambah Akun
+                                    </strong>
+
+                                    <small>
+                                        Posting akun Free Fire
+                                    </small>
+
+                                </span>
+
+                                <span>
+                                    →
+                                </span>
+
+                            </button>
+
+
+                            <button
+                                type="button"
+                                class="quick-action-card"
+                                data-add-category="scripts"
+                            >
+
+                                <span class="quick-action-icon">
+                                    💻
+                                </span>
+
+                                <span>
+
+                                    <strong>
+                                        Tambah Script
+                                    </strong>
+
+                                    <small>
+                                        Posting Script Generator
+                                    </small>
+
+                                </span>
+
+                                <span>
+                                    →
+                                </span>
+
+                            </button>
+
+                        </div>
+
+                    </section>
+
+
+                    <!-- RECENT PRODUCTS -->
+
+                    <section class="recent-products-section">
+
+                        <div class="section-heading-row">
+
+                            <div>
+
+                                <span class="section-eyebrow">
+                                    INVENTORY
+                                </span>
+
+                                <h2>
+                                    Produk Terbaru
+                                </h2>
+
+                            </div>
+
+                            <a
+                                href="#uid"
+                                data-admin-route="uid"
+                                class="view-all-link"
+                            >
+                                Lihat Semua →
+                            </a>
+
+                        </div>
+
+
+                        <div
+                            id="recent-products-list"
+                            class="recent-products-list"
+                        ></div>
+
+
+                        <div
+                            id="recent-products-empty"
+                            class="empty-state"
+                            hidden
+                        >
+
+                            <div class="empty-state-icon">
+                                📦
+                            </div>
+
+                            <h3>
+                                Belum Ada Produk
+                            </h3>
+
+                            <p>
+                                Tambahkan produk pertama melalui
+                                tombol Quick Action.
+                            </p>
+
+                        </div>
+
+                    </section>
+
+                </section>
+
+
+                <!-- =================================================
+                     UID SECTION
+                     ================================================= -->
+
+                <section
+                    id="uid-section"
+                    class="admin-section"
+                    data-admin-page="uid"
+                    hidden
+                >
+
+                    <div class="page-title-area">
+
+                        <div>
+
+                            <span class="section-eyebrow">
+                                PRODUCT MANAGEMENT
+                            </span>
+
+                            <h1>
+                                UID Free Fire
+                            </h1>
+
+                            <p>
+                                Kelola UID Free Fire yang akan tampil
+                                di website customer.
+                            </p>
+
+                        </div>
+
+                        <button
+                            type="button"
+                            class="primary-button"
+                            data-open-product-modal="uid"
+                        >
+                            + Tambah UID
+                        </button>
+
+                    </div>
+
+
+                    <div class="product-toolbar">
+
+                        <div class="search-box">
+
+                            <span>
+                                🔍
+                            </span>
+
+                            <input
+                                type="search"
+                                id="uid-admin-search"
+                                placeholder="Cari UID, jenis, atau nama produk..."
+                            >
+
+                        </div>
+
+
+                        <select
+                            id="uid-status-filter"
+                            class="filter-select"
+                        >
+
+                            <option value="all">
+                                Semua Status
+                            </option>
+
+                            <option value="available">
+                                Tersedia
+                            </option>
+
+                            <option value="sold">
+                                Terjual
+                            </option>
+
+                            <option value="hidden">
+                                Disembunyikan
+                            </option>
+
+                        </select>
+
+                    </div>
+
+
+                    <div
+                        id="uid-admin-list"
+                        class="admin-product-grid"
+                    ></div>
+
+
+                    <div
+                        id="uid-admin-empty"
+                        class="empty-state"
+                        hidden
+                    >
+
+                        <div class="empty-state-icon">
+                            🆔
+                        </div>
+
+                        <h2>
+                            Belum Ada UID
+                        </h2>
+
+                        <p>
+                            Tambahkan UID pertama untuk ditampilkan
+                            di website customer.
+                        </p>
+
+                    </div>
+
+                </section>
+
+
+                <!-- =================================================
+                     ACCOUNTS SECTION
+                     ================================================= -->
+
+                <section
+                    id="accounts-section"
+                    class="admin-section"
+                    data-admin-page="accounts"
+                    hidden
+                >
+
+                    <div class="page-title-area">
+
+                        <div>
+
+                            <span class="section-eyebrow">
+                                PRODUCT MANAGEMENT
+                            </span>
+
+                            <h1>
+                                Akun Free Fire
+                            </h1>
+
+                            <p>
+                                Kelola akun Free Fire yang tersedia
+                                untuk customer.
+                            </p>
+
+                        </div>
+
+                        <button
+                            type="button"
+                            class="primary-button"
+                            data-open-product-modal="accounts"
+                        >
+                            + Tambah Akun
+                        </button>
+
+                    </div>
+
+
+                    <div class="product-toolbar">
+
+                        <div class="search-box">
+
+                            <span>
+                                🔍
+                            </span>
+
+                            <input
+                                type="search"
+                                id="account-admin-search"
+                                placeholder="Cari nama akun atau keterangan..."
+                            >
+
+                        </div>
+
+
+                        <select
+                            id="account-status-filter"
+                            class="filter-select"
+                        >
+
+                            <option value="all">
+                                Semua Status
+                            </option>
+
+                            <option value="available">
+                                Tersedia
+                            </option>
+
+                            <option value="sold">
+                                Terjual
+                            </option>
+
+                            <option value="hidden">
+                                Disembunyikan
+                            </option>
+
+                        </select>
+
+                    </div>
+
+
+                    <div
+                        id="account-admin-list"
+                        class="admin-product-grid"
+                    ></div>
+
+
+                    <div
+                        id="account-admin-empty"
+                        class="empty-state"
+                        hidden
+                    >
+
+                        <div class="empty-state-icon">
+                            🎮
+                        </div>
+
+                        <h2>
+                            Belum Ada Akun
+                        </h2>
+
+                        <p>
+                            Tambahkan akun Free Fire pertama.
+                        </p>
+
+                    </div>
+
+                </section>
+
+
+                <!-- =================================================
+                     SCRIPTS SECTION
+                     ================================================= -->
+
+                <section
+                    id="scripts-section"
+                    class="admin-section"
+                    data-admin-page="scripts"
+                    hidden
+                >
+
+                    <div class="page-title-area">
+
+                        <div>
+
+                            <span class="section-eyebrow">
+                                PRODUCT MANAGEMENT
+                            </span>
+
+                            <h1>
+                                Script Generator
+                            </h1>
+
+                            <p>
+                                Kelola produk script generator yang
+                                tampil di website customer.
+                            </p>
+
+                        </div>
+
+                        <button
+                            type="button"
+                            class="primary-button"
+                            data-open-product-modal="scripts"
+                        >
+                            + Tambah Script
+                        </button>
+
+                    </div>
+
+
+                    <div class="product-toolbar">
+
+                        <div class="search-box">
+
+                            <span>
+                                🔍
+                            </span>
+
+                            <input
+                                type="search"
+                                id="script-admin-search"
+                                placeholder="Cari nama script atau keterangan..."
+                            >
+
+                        </div>
+
+
+                        <select
+                            id="script-status-filter"
+                            class="filter-select"
+                        >
+
+                            <option value="all">
+                                Semua Status
+                            </option>
+
+                            <option value="available">
+                                Tersedia
+                            </option>
+
+                            <option value="sold">
+                                Terjual
+                            </option>
+
+                            <option value="hidden">
+                                Disembunyikan
+                            </option>
+
+                        </select>
+
+                    </div>
+
+
+                    <div
+                        id="script-admin-list"
+                        class="admin-product-grid"
+                    ></div>
+
+
+                    <div
+                        id="script-admin-empty"
+                        class="empty-state"
+                        hidden
+                    >
+
+                        <div class="empty-state-icon">
+                            💻
+                        </div>
+
+                        <h2>
+                            Belum Ada Script
+                        </h2>
+
+                        <p>
+                            Tambahkan script generator pertama.
+                        </p>
+
+                    </div>
+
+                </section>
+
+
+                <!-- =================================================
+                     SETTINGS SECTION
+                     ================================================= -->
+
+                <section
+                    id="settings-section"
+                    class="admin-section"
+                    data-admin-page="settings"
+                    hidden
+                >
+
+                    <div class="page-title-area">
+
+                        <div>
+
+                            <span class="section-eyebrow">
+                                SYSTEM SETTINGS
+                            </span>
+
+                            <h1>
+                                Pengaturan
+                            </h1>
+
+                            <p>
+                                Informasi sistem dan konfigurasi
+                                Admin Panel alipstr.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="settings-grid">
+
+
+                        <!-- WEBSITE INFO -->
+
+                        <article class="settings-card">
+
+                            <div class="settings-card-header">
+
+                                <div class="settings-icon">
+                                    🌐
+                                </div>
+
+                                <div>
+
+                                    <h2>
+                                        Informasi Website
+                                    </h2>
+
+                                    <p>
+                                        Informasi aplikasi saat ini.
+                                    </p>
+
+                                </div>
+
+                            </div>
+
+
+                            <div class="settings-list">
+
+                                <div class="settings-row">
+
+                                    <span>
+                                        Nama Website
+                                    </span>
+
+                                    <strong>
+                                        alipstr
+                                    </strong>
+
+                                </div>
+
+
+                                <div class="settings-row">
+
+                                    <span>
+                                        Nama Panel
+                                    </span>
+
+                                    <strong>
+                                        alipstr Admin Panel
+                                    </strong>
+
+                                </div>
+
+
+                                <div class="settings-row">
+
+                                    <span>
+                                        Versi
+                                    </span>
+
+                                    <strong>
+                                        1.0.0
+                                    </strong>
+
+                                </div>
+
+
+                                <div class="settings-row">
+
+                                    <span>
+                                        Database
+                                    </span>
+
+                                    <strong
+                                        id="database-connection-status"
+                                        class="status-connected"
+                                    >
+                                        Memeriksa...
+                                    </strong>
+
+                                </div>
+
+                            </div>
+
+                        </article>
+
+
+                        <!-- ADMIN SESSION -->
+
+                        <article class="settings-card">
+
+                            <div class="settings-card-header">
+
+                                <div class="settings-icon">
+                                    🔐
+                                </div>
+
+                                <div>
+
+                                    <h2>
+                                        Sesi Admin
+                                    </h2>
+
+                                    <p>
+                                        Informasi keamanan sesi.
+                                    </p>
+
+                                </div>
+
+                            </div>
+
+
+                            <div class="settings-list">
+
+                                <div class="settings-row">
+
+                                    <span>
+                                        Status
+                                    </span>
+
+                                    <strong class="status-connected">
+                                        Aktif
+                                    </strong>
+
+                                </div>
+
+
+                                <div class="settings-row">
+
+                                    <span>
+                                        Login Device
+                                    </span>
+
+                                    <strong id="device-status">
+                                        Device Terverifikasi
+                                    </strong>
+
+                                </div>
+
+
+                                <div class="settings-row">
+
+                                    <span>
+                                        Sesi Login
+                                    </span>
+
+                                    <strong id="session-status">
+                                        Aktif
+                                    </strong>
+
+                                </div>
+
+                            </div>
+
+                        </article>
+
+
+                        <!-- DATABASE -->
+
+                        <article class="settings-card">
+
+                            <div class="settings-card-header">
+
+                                <div class="settings-icon">
+                                    🗄️
+                                </div>
+
+                                <div>
+
+                                    <h2>
+                                        Database
+                                    </h2>
+
+                                    <p>
+                                        Status koneksi database produk.
+                                    </p>
+
+                                </div>
+
+                            </div>
+
+
+                            <div class="database-status">
+
+                                <div class="database-indicator">
+
+                                    <span
+                                        id="database-status-dot"
+                                        class="status-dot"
+                                    ></span>
+
+                                    <strong id="database-status-text">
+                                        Memeriksa koneksi...
+                                    </strong>
+
+                                </div>
+
+                                <p id="database-last-sync">
+                                    Sinkronisasi belum diperiksa.
+                                </p>
+
+                            </div>
+
+                        </article>
+
+
+                        <!-- CUSTOMER WEBSITE -->
+
+                        <article class="settings-card">
+
+                            <div class="settings-card-header">
+
+                                <div class="settings-icon">
+                                    🛍️
+                                </div>
+
+                                <div>
+
+                                    <h2>
+                                        Website Customer
+                                    </h2>
+
+                                    <p>
+                                        Hubungan Admin dengan Store.
+                                    </p>
+
+                                </div>
+
+                            </div>
+
+
+                            <div class="customer-connection">
+
+                                <div class="connection-status">
+
+                                    <span class="status-dot"></span>
+
+                                    <strong>
+                                        Sinkronisasi Aktif
+                                    </strong>
+
+                                </div>
+
+                                <p>
+                                    Produk yang dibuat atau dihapus
+                                    melalui Admin Panel akan disinkronkan
+                                    dengan website customer melalui
+                                    database.
+                                </p>
+
+                                <a
+                                    href="../index.html"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    class="secondary-button"
+                                >
+                                    Buka Website Customer →
+                                </a>
+
+                            </div>
+
+                        </article>
+
+                    </div>
+
+                </section>
+
+            </div>
+
+        </main>
+
+    </div>
+
+</div>
+
+
+<!-- =========================================================
+     PRODUCT MODAL
+     ========================================================= -->
+
+<div
+    id="product-modal"
+    class="modal"
+    role="dialog"
+    aria-modal="true"
+    hidden
+>
+
+    <div
+        class="modal-overlay"
+        data-close-modal
+    ></div>
+
+
+    <div class="modal-container">
+
+        <div class="modal-header">
+
+            <div>
+
+                <span class="section-eyebrow">
+                    PRODUCT MANAGEMENT
+                </span>
+
+                <h2 id="product-modal-title">
+                    Tambah Produk
+                </h2>
+
+            </div>
+
+            <button
+                type="button"
+                class="modal-close"
+                data-close-modal
+            >
+                ×
+            </button>
+
+        </div>
+
+
+        <!-- PRODUCT FORM -->
+
+        <form
+            id="product-form"
+            class="product-form"
+            autocomplete="off"
+        >
+
+            <input
+                type="hidden"
+                id="product-id"
+                name="id"
+            >
+
+
+            <!-- CATEGORY -->
+
+            <div class="form-group">
+
+                <label for="product-category">
+                    Jenis Produk
+                </label>
+
+                <select
+                    id="product-category"
+                    name="category"
+                    required
+                >
+
+                    <option value="">
+                        Pilih jenis produk
+                    </option>
+
+                    <option value="uid">
+                        UID Free Fire
+                    </option>
+
+                    <option value="accounts">
+                        Akun Free Fire
+                    </option>
+
+                    <option value="scripts">
+                        Script Generator
+                    </option>
+
+                </select>
+
+            </div>
+
+
+            <!-- NAME -->
+
+            <div class="form-group">
+
+                <label for="product-name">
+                    Nama / Judul Produk
+                </label>
+
+                <input
+                    type="text"
+                    id="product-name"
+                    name="name"
+                    placeholder="Contoh: UID Sultan 12345678"
+                    maxlength="100"
+                    required
+                >
+
+            </div>
+
+
+            <!-- UID FIELDS -->
+
+            <div
+                id="uid-fields"
+                class="conditional-fields"
+                hidden
+            >
+
+                <div class="form-group">
+
+                    <label for="product-uid">
+                        ID UID
+                    </label>
+
+                    <input
+                        type="text"
+                        id="product-uid"
+                        name="uid"
+                        placeholder="Contoh: 12345678"
+                        inputmode="numeric"
+                        maxlength="30"
+                    >
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="product-uid-type">
+                        Jenis UID
+                    </label>
+
+                    <input
+                        type="text"
+                        id="product-uid-type"
+                        name="uidType"
+                        placeholder="Contoh: UID Sultan"
+                        maxlength="100"
+                    >
+
+                </div>
+
+            </div>
+
+
+            <!-- PRICE -->
+
+            <div class="form-group">
+
+                <label for="product-price">
+                    Harga
+                </label>
+
+                <div class="price-input-wrapper">
+
+                    <span>
+                        Rp
+                    </span>
+
+                    <input
+                        type="number"
+                        id="product-price"
+                        name="price"
+                        placeholder="50000"
+                        min="0"
+                        step="1000"
+                        inputmode="numeric"
+                        required
+                    >
+
+                </div>
+
+            </div>
+
+
+            <!-- DESCRIPTION -->
+
+            <div class="form-group">
+
+                <label for="product-description">
+                    Keterangan
+                </label>
+
+                <textarea
+                    id="product-description"
+                    name="description"
+                    rows="5"
+                    maxlength="1000"
+                    placeholder="Masukkan detail produk..."
+                    required
+                ></textarea>
+
+            </div>
+
+
+            <!-- IMAGE -->
+
+            <div class="form-group">
+
+                <label for="product-image">
+                    Gambar Produk
+                </label>
+
+                <input
+                    type="text"
+                    id="product-image"
+                    name="image"
+                    placeholder="assets/produk-uid-1.jpg"
+                >
+
+                <small>
+                    Masukkan URL atau path gambar produk.
+                </small>
+
+            </div>
+
+
+            <!-- STATUS -->
+
+            <div class="form-group">
+
+                <label for="product-status">
+                    Status Produk
+                </label>
+
+                <select
+                    id="product-status"
+                    name="status"
+                >
+
+                    <option value="available">
+                        Tersedia
+                    </option>
+
+                    <option value="sold">
+                        Terjual
+                    </option>
+
+                    <option value="hidden">
+                        Disembunyikan
+                    </option>
+
+                </select>
+
+            </div>
+
+
+            <!-- ERROR -->
+
+            <div
+                id="product-form-error"
+                class="form-error"
+                hidden
+            >
+                Terjadi kesalahan. Periksa kembali data produk.
+            </div>
+
+
+            <!-- ACTIONS -->
+
+            <div class="modal-actions">
+
+                <button
+                    type="button"
+                    class="secondary-button"
+                    data-close-modal
+                >
+                    Batal
+                </button>
+
+                <button
+                    type="submit"
+                    id="product-submit"
+                    class="primary-button"
+                >
+                    Simpan Produk
+                </button>
+
+            </div>
+
+        </form>
+
+    </div>
+
+</div>
+
+
+<!-- =========================================================
+     DELETE MODAL
+     ========================================================= -->
+
+<div
+    id="delete-modal"
+    class="modal"
+    role="dialog"
+    aria-modal="true"
+    hidden
+>
+
+    <div
+        class="modal-overlay"
+        data-close-delete-modal
+    ></div>
+
+
+    <div class="modal-container modal-small">
+
+        <div class="delete-modal-content">
+
+            <div class="delete-icon">
+                🗑️
+            </div>
+
+            <h2>
+                Hapus Produk?
+            </h2>
+
+            <p>
+                Produk yang dihapus akan hilang dari database
+                dan tidak akan tampil lagi di website customer.
+            </p>
+
+
+            <div class="delete-product-preview">
+
+                <strong id="delete-product-name">
+                    -
+                </strong>
+
+                <span id="delete-product-category">
+                    -
+                </span>
+
+            </div>
+
+
+            <div class="modal-actions">
+
+                <button
+                    type="button"
+                    class="secondary-button"
+                    data-close-delete-modal
+                >
+                    Batal
+                </button>
+
+                <button
+                    type="button"
+                    id="confirm-delete"
+                    class="danger-button"
+                >
+                    Ya, Hapus Produk
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<!-- =========================================================
+     SYSTEM MODAL
+     ========================================================= -->
+
+<div
+    id="system-modal"
+    class="modal"
+    role="dialog"
+    aria-modal="true"
+    hidden
+>
+
+    <div
+        class="modal-overlay"
+        data-close-system-modal
+    ></div>
+
+
+    <div class="modal-container modal-small">
+
+        <div class="system-modal-content">
+
+            <div
+                id="system-modal-icon"
+                class="system-modal-icon"
+            >
+                ℹ️
+            </div>
+
+            <h2 id="system-modal-title">
+                Informasi
+            </h2>
+
+            <p id="system-modal-message">
+                -
+            </p>
+
+            <button
+                type="button"
+                class="primary-button"
+                data-close-system-modal
+            >
+                Mengerti
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<!-- =========================================================
+     TOAST CONTAINER
+     ========================================================= -->
+
+<div
+    id="toast-container"
+    class="toast-container"
+    aria-live="polite"
+    aria-atomic="true"
+></div>
+
+
+<!-- =========================================================
+     JAVASCRIPT
+     
+     PENTING:
+     1. Supabase dimuat terlebih dahulu.
+     2. script.js dimuat setelah Supabase.
+     3. Keduanya masih berada DI DALAM <body>.
+     4. Tidak ada script setelah </html>.
+     ========================================================= -->
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+<script
+    src="script.js"
+    defer
+></script>
+
+
+</body>
+</html>
